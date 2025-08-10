@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <link rel="stylesheet" href="style.css" />
+  <title>Fitness Tracker App</title>
+  <style>
+    .d-none {
+      display: none;
+    }
+
+  
+  </style>
+</head>
+
+<body>
+  <!-- Login Container -->
+  <div class="container" id="login-container">
+    <h2>Login</h2>
+    <form id="login-form">
+      <input type="text" id="username" placeholder="Username" required />
+      <input type="password" id="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+      <div id="login-success-msg" class="d-none" style="color:green;">Login successful</div>
+    </form>
+  </div>
+
+  <!-- Main Fitness Tracker -->
+  <div class="container d-none" id="main-container">
+    <h2>Fitness Tracker</h2>
+    <form id="fitness-form">
+      <input type="date" id="date" required />
+      <input type="number" id="steps" placeholder="Steps taken" required />
+      <input type="number" id="calories" placeholder="Calories burned" required />
+      <input type="text" id="workout" placeholder="Workout type (e.g. running)" required />
+      <button type="submit" class="add-log-btn">Add Log</button>
+    </form>
+
+    <div class="log" id="log"></div>
+
+    <div class="summary" id="summary">
+      <h3>Progress Summary</h3>
+      <p id="summary-text">No logs yet.</p>
+    </div>
+
+    <!-- Graph section -->
+    <canvas id="workoutChart" style="margin-top: 30px;"></canvas>
+  </div>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="./script.js"></script>
+
+</body>
+</html>
